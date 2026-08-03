@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+@layer base {
+  body {
+    @apply bg-zinc-50 text-zinc-950 antialiased;
+  }
+  body.dark {
+    @apply bg-[#09090b] text-zinc-50;
+  }
+}
